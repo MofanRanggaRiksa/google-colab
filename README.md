@@ -1,22 +1,3 @@
-# 📓 Google Colab Projects
-
-Kumpulan proyek aplikasi web yang berjalan dari notebook **Google Colab** — tinggal buka, jalankan cell-nya, dan website-nya langsung bisa diakses lewat link yang muncul di output.
-
-| Proyek | Metode | Notebook | Dokumentasi |
-| :--- | :--- | :--- | :--- |
-| 💼 **Job Recommendation System** | GloVe + Cosine Similarity | [`PROYEK_JOB_LINKEDIN.ipynb`](job-recommendation/PROYEK_JOB_LINKEDIN.ipynb) | [README proyek](job-recommendation/README.md) |
-| 🧴 **Sistem Pakar Face Wash** | Forward Chaining + Certainty Factor | [`UAS_FW.ipynb`](UAS_FW.ipynb) | Di halaman ini, di bawah |
-
-## 💼 Job Recommendation System
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MofanRanggaRiksa/google-colab/blob/main/job-recommendation/PROYEK_JOB_LINKEDIN.ipynb)
-
-Rekomendasi pekerjaan berdasarkan kemiripan profil pengguna dengan **50 lowongan** (data LinkedIn): teks profil dan lowongan diubah menjadi vektor **GloVe** 100 dimensi, lalu diurutkan dengan **Cosine Similarity berbobot** (skill 0,30 · judul 0,20 · deskripsi 0,10 · kecocokan kata 0,40). Dilengkapi akun pengguna, profil, riwayat rekomendasi, dashboard admin CRUD lowongan, database SQLite, dan pengujian bawaan.
-
-Dataset-nya ada di folder [`job-recommendation/data/`](job-recommendation/data/) sebagai CSV — 50 lowongan dan 29 profil pengguna contoh (nama dianonimkan). Cara menjalankan, rute, dan catatan keamanannya lengkap di **[README Job Recommendation System](job-recommendation/README.md)**.
-
----
-
 # 🧴 Sistem Pakar Face Wash — Forward Chaining & Certainty Factor
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MofanRanggaRiksa/google-colab/blob/main/UAS_FW.ipynb)
